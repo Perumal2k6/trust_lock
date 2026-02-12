@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: 'Inter', sans-serif;
+        /* Removed default bg-slate-950 to allow theme toggle to control it */
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: 'Space Grotesk', sans-serif;
+    }
+}
+
+@layer utilities {
+    .text-glow {
+        text-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+    }
+
+    .bg-grid-pattern {
+        background-image: linear-gradient(to right, #1e293b 1px, transparent 1px),
+            linear-gradient(to bottom, #1e293b 1px, transparent 1px);
+        background-size: 40px 40px;
+    }
+
+    .bg-flow-blue {
+        background: linear-gradient(-45deg, #1e3a8a, #2563eb, #0ea5e9, #3b82f6);
+        background-size: 400% 400%;
+        animation: neonFlow 3s ease infinite;
+    }
+
+    .bg-flow-green {
+        background: linear-gradient(-45deg, #064e3b, #059669, #10b981, #34d399);
+        background-size: 400% 400%;
+        animation: neonFlow 3s ease infinite;
+    }
+
+    .bg-flow-purple {
+        background: linear-gradient(-45deg, #4c1d95, #7c3aed, #8b5cf6, #c026d3);
+        background-size: 400% 400%;
+        animation: neonFlow 3s ease infinite;
+    }
+
+    @keyframes neonFlow {
+        0% {
+            background-position: 0% 50%;
+        }
+
+        50% {
+            background-position: 100% 50%;
+        }
+
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+
+    /* Custom Animations for Robot UI */
+    @keyframes blink {
+
+        0%,
+        100% {
+            opacity: 1;
+        }
+
+        50% {
+            opacity: 0.4;
+        }
+    }
+
+    .animate-blink {
+        animation: blink 3s infinite;
+    }
+
+    @keyframes scan {
+        0% {
+            top: 0%;
+            opacity: 0;
+        }
+
+        10% {
+            opacity: 1;
+        }
+
+        90% {
+            opacity: 1;
+        }
+
+        100% {
+            top: 100%;
+            opacity: 0;
+        }
+    }
+
+    .animate-scan {
+        animation: scan 3s linear infinite;
+    }
+
+    .typing-effect {
+        animation: slideIn 0.3s ease-out;
+    }
+
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateY(5px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
