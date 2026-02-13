@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useLocation, Link } from 'react-router-dom';
-import { ShieldCheck, ShieldAlert, AlertTriangle, AlertOctagon, Share2, ArrowRight } from 'lucide-react';
+import { ShieldCheck, AlertTriangle, AlertOctagon, Share2, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const ResultPage = () => {

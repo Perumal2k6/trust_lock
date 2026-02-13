@@ -1,6 +1,6 @@
 import React, { Suspense } from 'react';
 import { Link } from 'react-router-dom';
-import { Scan, Activity, ArrowRight, Zap, CheckCircle2, Cpu, Lock } from 'lucide-react';
+import { Scan, Activity, Zap, Cpu, Lock } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 // Lazy load Spline

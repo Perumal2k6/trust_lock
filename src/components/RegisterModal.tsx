@@ -66,6 +66,7 @@ const RegisterModal: React.FC<RegisterModalProps> = ({ isOpen, onClose }) => {
                         <img
                             src="/tg.jpeg"
                             alt="Logo"
+                            loading="lazy"
                             className="relative w-20 h-20 rounded-2xl mx-auto shadow-2xl border border-slate-200 dark:border-slate-800 object-cover"
                         />
                     </div>

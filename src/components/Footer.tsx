@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 const Footer = () => {
     return (
@@ -11,7 +11,7 @@ const Footer = () => {
                     <div className="col-span-1 md:col-span-2">
                         <div className="flex items-center gap-2 mb-4 group">
                             <div className="relative">
-                                <img src="/tg.jpeg" alt="TrustLock Logo" className="h-6 w-6 object-contain rounded-full relative z-10 opacity-90" />
+                                <img src="/tg.jpeg" alt="TrustLock Logo" loading="lazy" className="h-6 w-6 object-contain rounded-full relative z-10 opacity-90" />
                                 <div className="absolute inset-0 bg-green-500/30 blur-md rounded-full group-hover:bg-green-500/50 transition-colors" />
                             </div>
                             <span className="text-xl font-bold text-white tracking-tight drop-shadow-[0_0_10px_rgba(34,197,94,0.2)]">

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { X, Lock, User, ArrowRight, ShieldCheck } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { X, Lock, User, ArrowRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 interface LoginModalProps {
@@ -59,6 +59,7 @@ const LoginModal: React.FC<LoginModalProps> = ({ isOpen, onClose }) => {
                         <img
                             src="/tg.jpeg"
                             alt="TrustGuard Logo"
+                            loading="lazy"
                             className="relative w-20 h-20 rounded-2xl mx-auto mb-6 shadow-2xl border border-slate-700/50 object-cover"
                         />
                     </div>

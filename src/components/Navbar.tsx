@@ -19,7 +19,7 @@ const Navbar = () => {
                         <div className="flex items-center gap-6">
                             <Link to="/" className="flex items-center gap-2 group">
                                 <div className="relative">
-                                    <img src="/tg.jpeg" alt="TrustLock Logo" className="h-8 w-8 object-contain rounded-full relative z-10" />
+                                    <img src="/tg.jpeg" alt="TrustLock Logo" loading="lazy" className="h-8 w-8 object-contain rounded-full relative z-10" />
                                     <div className="absolute inset-0 bg-green-500/20 blur-lg rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                                 </div>
                                 <span className="font-bold text-xl tracking-tight text-slate-900 dark:text-white group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors">

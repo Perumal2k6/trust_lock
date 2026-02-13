@@ -90,6 +90,7 @@ const HumanoidBot: React.FC<HumanoidBotProps> = ({ activeField, guideMessage }) 
                             <img
                                 src="/robot.png"
                                 alt="TrustBot"
+                                loading="lazy"
                                 className="w-full h-full object-contain filter drop-shadow-[0_0_10px_rgba(34,211,238,0.6)]"
                             />
 

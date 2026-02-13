@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Search, User, Users, Calendar, Hash, Image as ImageIcon, FileText, ChevronRight, ScanLine, ShieldAlert, Cpu, Activity, Instagram, Twitter, Facebook, Globe, MessageCircle } from 'lucide-react';
+import { User, Users, Calendar, Hash, Image as ImageIcon, FileText, ChevronRight, ScanLine, ShieldAlert, Activity, Instagram, Twitter, Facebook, Globe, MessageCircle } from 'lucide-react';
 import NeuralBackground from '../../components/NeuralBackground';
 import HumanoidBot from '../../components/HumanoidBot';
 

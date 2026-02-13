@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Users, AlertTriangle, ShieldCheck, Activity, Search } from 'lucide-react';
 
 const AdminPage = () => {
